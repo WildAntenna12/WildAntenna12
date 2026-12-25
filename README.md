@@ -1,16 +1,15 @@
-## Hi there 👋
+# Sup, I'm WildAntenna12 📝
 
-<!--
-**WildAntenna12/WildAntenna12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Thinking in code. Backend engineer.
 
-Here are some ideas to get you started:
+Self-taught programmer | C++ & Python. Debugging something, probably. Loves dogs. Native Arabic, conversational Hungarian. 🎯 🧪
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Things I'm into:** side projects, distributed systems and developer tooling
+
+**Who am I:** Backend engineer · Kotlin.
+
+**Random fact:** I learned Git before I learned HTML.
+
+**Spoken languages:** Native Latvian, learning Estonian
+
+**Things I build with:** TypeScript, Dart, C++ & Python, C++, Python & Django, Go & PostgreSQL, SQL
